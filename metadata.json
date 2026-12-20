@@ -1,0 +1,6 @@
+{
+  "name": "FCFS CPU Scheduling Visualizer",
+  "description": "Interactive operating systems lab for First-Come, First-Served (FCFS) CPU scheduling with waiting time, turnaround time, console output, and exportable image-based Gantt charts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
